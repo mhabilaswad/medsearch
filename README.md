@@ -1,34 +1,53 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# MedSearch - Medicine Information Search Platform
 
-## Getting Started
+## Overview
 
-First, run the development server:
+MedSearch is a web-based platform designed to make medicine information easier to find and understand. It provides users with access to information about medications, including their dosage, indications, and potential side effects.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
+The platform aims to simplify the process of searching for medicine information through a centralized and accessible interface.
+
+## Key Features
+
+- **Medicine Search:** Search for medicines through a dedicated web interface.
+- **Medicine Information:** Access information about medications from different pharmaceutical companies.
+- **Dosage Information:** View dosage details associated with available medicines.
+- **Indications:** Explore the intended uses and medical purposes of medications.
+- **Side Effects:** Find information about potential side effects.
+- **Web Interface:** Browse medicine information through a user-friendly website.
+
+## Objectives
+
+- Improve access to medicine-related information.
+- Provide a centralized platform for searching medication details.
+- Make medicine information easier to navigate and understand.
+- Support users in finding relevant information before consulting healthcare professionals.
+
+## Project Structure
+
+```text
+medsearch/
+│
+├── frontend/
+│   └── ...
+│
+├── backend/
+│   └── ...
+│
+├── README.md
+└── ...
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+*Note: The project structure above is illustrative. Update it to match the actual repository structure.*
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Website
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Add your deployed website URL here.
 
-## Learn More
+## Contact
 
-To learn more about Next.js, take a look at the following resources:
+- **Email:** medsearch@gmail.com
+- **Instagram:** @MedSearch
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Disclaimer
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+MedSearch is an information search platform and is not a substitute for professional medical advice, diagnosis, or treatment. Users should consult qualified healthcare professionals regarding medication use and dosage.
